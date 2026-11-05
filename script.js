@@ -175,6 +175,7 @@ function setupTreatments() {
       const data = getDetail(item);
       inline.innerHTML = active && data ? markup(data, item.dataset.treatment) : "";
     });
+    setupWhatsApp();
   };
   const renderDetail = (button) => {
     const data = getDetail(button);
