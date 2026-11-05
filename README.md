@@ -17,17 +17,16 @@ Depois acesse `http://localhost:8080`.
 - `index.html`: textos, estrutura, SEO e URLs das imagens editoriais.
 - `styles.css`: tokens de cor, tipografia, espaçamentos, responsividade e animações.
 - `script.js`: interações e configuração comercial.
-- `assets/team-gabriella.jpg` e `assets/team-larissa.png`: fotos usadas na seção da equipe.
+- `assets/team-gabriella.jpg`, `assets/team-larissa.png`, `assets/massoterapia-sem-texto.jpg` e `assets/fachada-moldar.png`: fotos reais usadas nas áreas de equipe, massoterapia e localização, sem repetir a fachada na galeria.
 
 ### WhatsApp e Instagram
 
 O WhatsApp oficial já está configurado em `script.js` com mensagens curtas que identificam a origem pelo site. O Instagram oficial está aplicado no contato e no footer.
 
-## Pendências comerciais
+## Informações aplicadas
 
-- Endereço completo e link do mapa.
-- Horários de atendimento.
-- Fotos reais autorizadas da clínica e do espaço.
-- Depoimentos reais e autorizados, caso a seção de prova social seja adicionada.
+- Endereço: Rua Prof. Figueiras, 117, Perdões–MG, CEP 37260-000.
+- Funcionamento: segunda a sexta, das 8h às 20h; sábado, das 8h às 15h.
+- Localização e panorama integrados ao Google Maps.
+- WhatsApp com mensagens curtas identificando que o contato veio pelo site.
 
-As imagens atuais são referências editoriais remotas e devem ser substituídas por imagens da Moldar antes da publicação final.

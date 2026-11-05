@@ -8,10 +8,11 @@ const business = {
   mapsUrl: "https://www.google.com/maps/@-21.0909555,-45.0861834,838a,75y,15.75h,88.33t/data=!3m7!1e1!3m5!1sXnjsgWotchP3iTxNCMzUtQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D1.667179718406885%26panoid%3DXnjsgWotchP3iTxNCMzUtQ%26yaw%3D15.745637030271922!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
   directionsUrl: "https://www.google.com/maps/dir/?api=1&destination=-21.0909555,-45.0861834",
   whatsappMessages: {
-    booking: "Olá! Vim pelo site da Moldar e gostaria de agendar um horário.",
+    booking: "Olá! Vim pelo site da Moldar e quero conhecer os horários disponíveis.",
     massagens: "Olá! Vim pelo site da Moldar e quero saber sobre massagens.",
     gabriella: "Olá! Vim pelo site da Moldar e quero saber sobre harmonização facial.",
     laser: "Olá! Vim pelo site da Moldar e quero saber sobre procedimentos a laser.",
+    harmonizacao: "Olá! Vim pelo site da Moldar e quero saber sobre harmonização facial.",
     estetica: "Olá! Vim pelo site da Moldar e quero saber sobre estética feminina.",
     outros: "Olá! Vim pelo site da Moldar e quero conhecer outros cuidados.",
     questions: "Olá! Vim pelo site da Moldar e tenho uma dúvida."
@@ -152,25 +153,54 @@ function setupTreatments() {
   const details = {
     massagens: { eyebrow: "Seu momento de relaxar", title: "Massagens", text: "Entre a correria do dia a dia e os compromissos da rotina, permita-se fazer uma pausa. Nossas massagens são um convite para desacelerar e dedicar um tempo ao seu bem-estar.", cta: "Conhecer massagens" },
     laser: { eyebrow: "Tecnologia a favor do seu cuidado", title: "Procedimentos a laser", text: "Conheça os procedimentos a laser disponíveis na Moldar, suas indicações e os cuidados envolvidos. Nossa equipe poderá orientar você sobre as opções oferecidas.", cta: "Conhecer procedimentos" },
+    harmonizacao: { eyebrow: "Beleza com indicação individual", title: "Harmonização facial", text: "Converse com a Gabriella Monteiro sobre botox e ácido hialurônico. A indicação é feita após uma avaliação individual, de acordo com seus objetivos e características.", cta: "Tirar dúvidas sobre harmonização" },
     estetica: { eyebrow: "Mais cuidado para a sua beleza", title: "Estética feminina", text: "Cada mulher tem suas preferências e sua própria maneira de se sentir bonita. Conheça cuidados estéticos para quem deseja dedicar mais atenção à beleza e ao autocuidado.", cta: "Conhecer cuidados estéticos" },
     outros: { eyebrow: "Seu autocuidado pode ir além", title: "Outros cuidados", text: "Quer conhecer outras opções de atendimento? Converse com a Moldar e descubra quais serviços estão disponíveis.", cta: "Ver outras opções" }
   };
   const detail = $("#treatmentDetail");
   if (!detail) return;
+  const markup = (data, treatment) => `<p class="eyebrow">${data.eyebrow}</p><h3>${data.title}</h3><p>${data.text}</p><a class="arrow-link arrow-link--light js-whatsapp" href="#contato" data-message="${treatment}">${data.cta} <span aria-hidden="true">↗</span></a>`;
+  const getDetail = (button) => {
+    const key = (button?.dataset?.treatment || "").trim();
+    return details[key] || ((button?.textContent || "").toLowerCase().includes("harmonização") ? details.harmonizacao : null);
+  };
+  const syncInlineDetails = (activeButton) => {
+    $$(".treatment-entry").forEach((entry) => {
+      const item = $(".treatment-item", entry);
+      const inline = $(".treatment-inline", entry);
+      const active = item === activeButton;
+      entry.classList.toggle("is-active", active);
+      if (!inline) return;
+      inline.hidden = !active;
+      const data = getDetail(item);
+      inline.innerHTML = active && data ? markup(data, item.dataset.treatment) : "";
+    });
+  };
+  const renderDetail = (button) => {
+    const data = getDetail(button);
+    if (!data) return;
+    detail.innerHTML = markup(data, button.dataset.treatment);
+    setupWhatsApp();
+  };
+  const initial = $(".treatment-item.is-active");
+  if (initial && details[initial.dataset.treatment]) {
+    renderDetail(initial);
+    syncInlineDetails(initial);
+  }
   $$(".treatment-item").forEach((button) => {
     button.addEventListener("click", () => {
-      const data = details[button.dataset.treatment];
+      const data = getDetail(button);
       if (!data) return;
       $$(".treatment-item").forEach((item) => {
         const active = item === button;
         item.classList.toggle("is-active", active);
-        item.setAttribute("aria-selected", String(active));
+        item.setAttribute("aria-expanded", String(active));
       });
+      syncInlineDetails(button);
       detail.classList.remove("is-visible");
       window.setTimeout(() => {
-        detail.innerHTML = `<p class="eyebrow">${data.eyebrow}</p><h3>${data.title}</h3><p>${data.text}</p><a class="arrow-link arrow-link--light js-whatsapp" href="#contato" data-message="${button.dataset.treatment}">${data.cta} <span aria-hidden="true">↗</span></a>`;
+        renderDetail(button);
         detail.classList.add("is-visible");
-        setupWhatsApp();
       }, reduceMotion ? 0 : 180);
     });
   });
@@ -220,3 +250,4 @@ document.addEventListener("DOMContentLoaded", () => {
   setupMagneticButtons();
   $("#currentYear").textContent = String(new Date().getFullYear());
 });
+
