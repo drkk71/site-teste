@@ -13,7 +13,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css?v=20261105" />
+    <link rel="stylesheet" href="styles.css?v=20261105-mobile" />
     <title>Moldar Centro Estético | Massagens e Estética em Perdões – MG</title>
     <script type="application/ld+json">
       {
@@ -54,7 +54,6 @@
           <a href="#tratamentos">Tratamentos</a>
           <a href="#equipe">Equipe</a>
           <a href="#localizacao">Localização</a>
-          <a href="#espaco">Espaço</a>
           <a href="#contato">Contato</a>
           <a class="button button--small button--dark magnetic js-whatsapp" href="#contato" data-message="booking">Falar com a equipe <span aria-hidden="true">↗</span></a>
         </nav>
@@ -66,98 +65,66 @@
         <div class="hero__wash"></div>
         <div class="hero__image" role="img" aria-label="Imagem editorial de autocuidado e bem-estar"></div>
         <div class="container hero__content">
-          <p class="eyebrow hero-reveal">Estética <span>•</span> bem-estar <span>•</span> Perdões–MG</p>
+          <p class="eyebrow hero-reveal">Estética e bem-estar em Perdões, MG</p>
           <h1 class="display hero-reveal">Estética e bem-estar em Perdões.<br />Um cuidado pensado para <em>você.</em></h1>
-          <p class="hero__intro hero-reveal">Massagens, harmonização facial, procedimentos a laser e estética feminina, com orientação clara para você escolher seu próximo cuidado.</p>
+          <p class="hero__intro hero-reveal">Massagens, cuidados faciais e procedimentos a laser com atendimento personalizado.</p>
           <div class="hero__actions hero-reveal">
             <a class="button button--dark magnetic js-whatsapp" href="#contato" data-message="booking">Falar com a equipe <span aria-hidden="true">↗</span></a>
             <a class="text-link" href="#tratamentos">Ver tratamentos <span aria-hidden="true">↓</span></a>
           </div>
-          <div class="hero__location hero-reveal"><span class="mini-dot"></span> Atendimento personalizado • agendamento direto pelo WhatsApp</div>
         </div>
-        <a class="hero__scroll" href="#pausa" aria-label="Rolar para a próxima seção"><span>Role para descobrir</span><i></i></a>
+        <a class="hero__scroll" href="#tratamentos" aria-label="Rolar para os tratamentos"><span>Role para descobrir</span><i></i></a>
         <div class="hero__stamp" aria-hidden="true"><span>um espaço para</span><strong>você</strong></div>
-      </section>
-
-      <div class="trust-strip" aria-label="Destaques da Moldar">
-        <div class="container trust-strip__inner">
-          <span>perdões · mg</span><i></i><span>atendimento personalizado</span><i></i><span>massagens</span><i></i><span>harmonização facial</span><i></i><span>procedimentos a laser</span><i></i><span>agendamento pelo WhatsApp</span>
-        </div>
-      </div>
-
-      <section class="section emotional" id="pausa">
-        <div class="container split split--emotional">
-          <div class="image-frame image-frame--tall emotional-photo">
-            <img src="assets/massoterapia-sem-texto.jpg" alt="Massoterapia em atendimento na Moldar Centro Estético" width="760" height="962" fetchpriority="high" decoding="async" />
-            <span class="image-caption">Massoterapia · Moldar Centro Estético</span>
-          </div>
-          <div class="emotional__copy">
-            <p class="eyebrow reveal">Um convite para desacelerar</p>
-            <h2 class="title reveal">Em meio a tantos compromissos, escolha cuidar de <em>você.</em></h2>
-            <div class="body-copy reveal">
-              <p>Em meio à rotina, você também merece atenção. Reservar um momento para cuidar do corpo, da beleza e do bem-estar é uma forma de valorizar a si mesma.</p>
-              <p>Na Moldar, esse momento é leve, acolhedor e especial — do primeiro contato ao cuidado que combina com você.</p>
-            </div>
-            <p class="script-note reveal">Um tempo para você.<br />Um carinho com a sua autoestima.</p>
-            <a class="arrow-link reveal" href="#tratamentos">Descubra a sua pausa <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
       </section>
 
       <section class="section treatments" id="tratamentos">
         <div class="container">
           <div class="section-heading section-heading--light reveal">
             <div>
-              <p class="eyebrow">Cuidados pensados para você</p>
-              <h2 class="title">Escolha o cuidado que combina com o seu <em>momento.</em></h2>
+              <p class="eyebrow">Tratamentos</p>
+              <h2 class="title">Encontre o cuidado para o seu momento.</h2>
             </div>
-            <p class="section-heading__aside">Massagens, harmonização facial, procedimentos a laser e cuidados estéticos femininos para você tirar dúvidas antes de agendar.</p>
+            <p class="section-heading__aside">Veja as opções e tire suas dúvidas diretamente com a equipe.</p>
           </div>
 
           <div class="treatments-layout">
             <div class="treatment-list" role="group" aria-label="Tratamentos disponíveis">
               <div class="treatment-entry is-active">
                 <button class="treatment-item is-active reveal" type="button" aria-expanded="true" aria-controls="treatmentDetail treatmentInlineMassagens" data-treatment="massagens">
-                  <span class="treatment-number">01</span><span class="treatment-name">Massagens</span><span class="treatment-arrow" aria-hidden="true">↗</span>
+                  <img class="treatment-thumb" src="assets/massoterapia-sem-texto.jpg" alt="" width="760" height="962" loading="lazy" /><span class="treatment-name">Massagens</span><span class="treatment-arrow" aria-hidden="true">↗</span>
                 </button>
                 <div class="treatment-inline" id="treatmentInlineMassagens" role="region" aria-live="polite"></div>
               </div>
               <div class="treatment-entry">
                 <button class="treatment-item reveal" type="button" aria-expanded="false" aria-controls="treatmentDetail treatmentInlineLaser" data-treatment="laser">
-                  <span class="treatment-number">02</span><span class="treatment-name">Procedimentos a laser</span><span class="treatment-arrow" aria-hidden="true">↗</span>
+                  <img class="treatment-thumb" src="https://images.unsplash.com/photo-1700760933574-9f0f4ea9aa3b?auto=format&amp;fit=crop&amp;w=360&amp;h=360&amp;q=70" alt="" width="360" height="360" loading="lazy" /><span class="treatment-name">Procedimentos a laser</span><span class="treatment-arrow" aria-hidden="true">↗</span>
                 </button>
                 <div class="treatment-inline" id="treatmentInlineLaser" role="region" aria-live="polite" hidden></div>
               </div>
               <div class="treatment-entry">
                 <button class="treatment-item reveal" type="button" aria-expanded="false" aria-controls="treatmentDetail treatmentInlineHarmonizacao" data-treatment="harmonizacao">
-                  <span class="treatment-number">03</span><span class="treatment-name">Harmonização facial</span><span class="treatment-arrow" aria-hidden="true">↗</span>
+                  <img class="treatment-thumb" src="https://images.unsplash.com/photo-1761819921052-2c34973e012c?auto=format&amp;fit=crop&amp;w=360&amp;h=360&amp;q=70" alt="" width="360" height="360" loading="lazy" /><span class="treatment-name">Harmonização facial</span><span class="treatment-arrow" aria-hidden="true">↗</span>
                 </button>
                 <div class="treatment-inline" id="treatmentInlineHarmonizacao" role="region" aria-live="polite" hidden></div>
               </div>
               <div class="treatment-entry">
                 <button class="treatment-item reveal" type="button" aria-expanded="false" aria-controls="treatmentDetail treatmentInlineEstetica" data-treatment="estetica">
-                  <span class="treatment-number">04</span><span class="treatment-name">Estética feminina</span><span class="treatment-arrow" aria-hidden="true">↗</span>
+                  <img class="treatment-thumb" src="https://images.unsplash.com/photo-1731355771317-b2ab72c79124?auto=format&amp;fit=crop&amp;w=360&amp;h=360&amp;q=70" alt="" width="360" height="360" loading="lazy" /><span class="treatment-name">Estética feminina</span><span class="treatment-arrow" aria-hidden="true">↗</span>
                 </button>
                 <div class="treatment-inline" id="treatmentInlineEstetica" role="region" aria-live="polite" hidden></div>
-              </div>
-              <div class="treatment-entry">
-                <button class="treatment-item reveal" type="button" aria-expanded="false" aria-controls="treatmentDetail treatmentInlineOutros" data-treatment="outros">
-                  <span class="treatment-number">05</span><span class="treatment-name">Outros cuidados</span><span class="treatment-arrow" aria-hidden="true">↗</span>
-                </button>
-                <div class="treatment-inline" id="treatmentInlineOutros" role="region" aria-live="polite" hidden></div>
               </div>
             </div>
 
             <article class="treatment-detail reveal" id="treatmentDetail" role="tabpanel" aria-live="polite">
-              <p class="eyebrow">Seu momento de relaxar</p>
+              <p class="eyebrow">Massoterapia</p>
               <h3>Massagens</h3>
-              <p>Entre a correria do dia a dia e os compromissos da rotina, permita-se fazer uma pausa. Nossas massagens são um convite para desacelerar e dedicar um tempo ao seu bem-estar.</p>
+              <p>Uma pausa para relaxar e cuidar do corpo. Converse com a equipe sobre as massagens disponíveis.</p>
               <a class="arrow-link arrow-link--light js-whatsapp" href="#contato" data-message="massagens">Conhecer massagens <span aria-hidden="true">↗</span></a>
             </article>
           </div>
 
           <div class="treatments-footer reveal">
-            <span>Escolha um cuidado para conhecer mais</span>
+            <span>Não sabe por onde começar? Converse com a equipe.</span>
             <a class="button button--light magnetic js-whatsapp" href="#contato" data-message="booking">Consultar horários e valores <span aria-hidden="true">↗</span></a>
           </div>
         </div>
@@ -179,46 +146,6 @@
               <div class="team-card__meta"><span class="team-card__number">02</span><p class="eyebrow">Massoterapia</p><h3>Larissa</h3><p>Massoterapeuta da Moldar, pronta para receber você em um momento de pausa e bem-estar.</p><a class="arrow-link js-whatsapp" href="#contato" data-message="massagens">Falar sobre massagens <span aria-hidden="true">↗</span></a></div>
             </article>
           </div>
-        </div>
-      </section>
-
-      <section class="section location" id="localizacao">
-        <div class="container">
-          <div class="section-heading reveal">
-            <div><p class="eyebrow">Como chegar</p><h2 class="title">Encontre a Moldar<br />em <em>Perdões.</em></h2></div>
-            <p class="section-heading__aside">Veja a fachada, confira a localização no mapa e trace sua rota até o nosso espaço.</p>
-          </div>
-          <div class="location-layout">
-            <figure class="location-facade"><img src="assets/fachada-moldar.png" alt="Fachada da Moldar Centro Estético em Perdões, Minas Gerais" width="819" height="818" loading="lazy" /><figcaption>fachada Moldar Centro Estético</figcaption></figure>
-            <div class="location-content reveal">
-              <div class="location-address"><small>Localização</small><h3>Moldar Centro Estético</h3><p>Rua Prof. Figueiras, 117<br />Perdões · MG · CEP 37260-000</p></div>
-              <div class="location-actions"><a class="button button--dark magnetic js-maps" href="#localizacao" data-map-action="panorama">Abrir panorama no Maps <span aria-hidden="true">↗</span></a><a class="text-link js-maps" href="#localizacao" data-map-action="route">Traçar rota pelo GPS <span aria-hidden="true">↗</span></a></div>
-              <div class="location-map"><iframe title="Mapa com a localização da Moldar Centro Estético" src="https://www.google.com/maps?q=-21.0909555,-45.0861834&amp;z=18&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section gallery" id="espaco">
-        <div class="container">
-          <div class="gallery-intro gallery-intro--clean reveal">
-            <div><p class="eyebrow">Um espaço especial</p><h2 class="title">Entre, respire,<br /><em>sinta-se em casa.</em></h2></div>
-            <div class="gallery-intro__copy"><p>Na Moldar, o cuidado começa na forma de receber: com calma, atenção e orientação para você aproveitar o seu momento.</p><a class="arrow-link" href="#localizacao">Ver fachada e localização <span aria-hidden="true">↗</span></a></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section journey" id="agendamento">
-        <div class="container">
-          <div class="section-heading reveal"><div><p class="eyebrow">Seu próximo passo</p><h2 class="title">Cuidar de você pode ser<br />mais simples do que <em>imagina.</em></h2></div><p class="section-heading__aside">Veja como entrar em contato e organizar seu próximo atendimento na Moldar.</p></div>
-          <div class="timeline">
-            <div class="timeline__track"><span></span></div>
-            <article class="timeline-item reveal"><span class="timeline-item__number">01</span><div><h3>Converse com a gente</h3><p>Clique no botão de WhatsApp e conte qual serviço despertou seu interesse.</p></div></article>
-            <article class="timeline-item reveal"><span class="timeline-item__number">02</span><div><h3>Encontre seu cuidado</h3><p>Conheça os atendimentos disponíveis e esclareça suas dúvidas.</p></div></article>
-            <article class="timeline-item reveal"><span class="timeline-item__number">03</span><div><h3>Escolha seu horário</h3><p>Consulte nossa disponibilidade e combine seu atendimento.</p></div></article>
-            <article class="timeline-item reveal"><span class="timeline-item__number">04</span><div><h3>Aproveite seu momento</h3><p>Venha até a Moldar e dedique esse tempo especialmente a você.</p></div></article>
-          </div>
-          <div class="center-cta reveal"><a class="button button--dark magnetic js-whatsapp" href="#contato" data-message="booking">Consultar horários e valores <span aria-hidden="true">↗</span></a></div>
         </div>
       </section>
 
@@ -247,13 +174,20 @@
         </div>
       </section>
 
-      <section class="final-cta" id="final-cta">
-        <div class="final-cta__glow" aria-hidden="true"></div>
-        <div class="container final-cta__inner">
-          <p class="eyebrow reveal">O seu próximo momento começa aqui</p>
-          <h2 class="display reveal">Você cuida de tanta coisa.<br />Que tal reservar um <em>momento para si?</em></h2>
-          <p class="final-cta__intro reveal">Seja para relaxar, cuidar da beleza ou simplesmente sair um pouco da rotina, a Moldar está aqui para receber você.</p>
-          <a class="button button--light magnetic js-whatsapp reveal" href="#contato" data-message="booking">Começar minha conversa <span aria-hidden="true">↗</span></a>
+      <section class="section location" id="localizacao">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div><p class="eyebrow">Como chegar</p><h2 class="title">Encontre a Moldar em Perdões.</h2></div>
+            <p class="section-heading__aside">Rua Prof. Figueiras, 117 · Perdões, MG</p>
+          </div>
+          <div class="location-layout">
+            <figure class="location-facade"><img src="assets/fachada-moldar.png" alt="Fachada da Moldar Centro Estético em Perdões, Minas Gerais" width="819" height="818" loading="lazy" /><figcaption>Fachada da Moldar</figcaption></figure>
+            <div class="location-content reveal">
+              <div class="location-address"><small>Localização</small><h3>Moldar Centro Estético</h3><p>Rua Prof. Figueiras, 117<br />Perdões · MG · CEP 37260-000</p></div>
+              <div class="location-actions"><a class="button button--dark magnetic js-maps" href="#localizacao" data-map-action="panorama">Ver fachada no Maps <span aria-hidden="true">↗</span></a><a class="text-link js-maps" href="#localizacao" data-map-action="route">Traçar rota <span aria-hidden="true">↗</span></a></div>
+              <div class="location-map"><iframe title="Mapa com a localização da Moldar Centro Estético" src="https://www.google.com/maps?q=-21.0909555,-45.0861834&amp;z=18&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+            </div>
+          </div>
         </div>
       </section>
     </main>
@@ -261,14 +195,14 @@
     <footer class="site-footer">
       <div class="container footer-top">
         <div class="footer-brand"><a class="brand brand--light" href="#inicio"><span class="brand-mark" aria-hidden="true">M</span><span class="brand-copy"><strong>Moldar</strong><small>Centro Estético</small></span></a><p>Um espaço para cuidar de si com delicadeza, presença e intenção.</p></div>
-        <div class="footer-links"><div><small>Navegue</small><a href="#tratamentos">Tratamentos</a><a href="#equipe">Equipe</a><a href="#localizacao">Localização</a><a href="#espaco">O espaço</a></div><div><small>Converse</small><a class="js-whatsapp" href="#contato" data-message="booking">Agendar pelo WhatsApp</a><a href="https://www.instagram.com/moldar_centroestetico/" target="_blank" rel="noopener noreferrer">Instagram oficial</a><a href="#faq">Dúvidas frequentes</a><span>Perdões · MG</span></div></div>
+        <div class="footer-links"><div><small>Navegue</small><a href="#tratamentos">Tratamentos</a><a href="#equipe">Equipe</a><a href="#localizacao">Localização</a></div><div><small>Converse</small><a class="js-whatsapp" href="#contato" data-message="booking">Agendar pelo WhatsApp</a><a href="https://www.instagram.com/moldar_centroestetico/" target="_blank" rel="noopener noreferrer">Instagram oficial</a><a href="#faq">Dúvidas frequentes</a><span>Perdões · MG</span></div></div>
       </div>
       <div class="container footer-bottom"><span>© <span id="currentYear"></span> Moldar Centro Estético</span><span>Feito para o seu momento.</span></div>
     </footer>
 
     <a class="whatsapp-fab js-whatsapp" href="#contato" data-message="booking" aria-label="Falar pelo WhatsApp"><span class="whatsapp-fab__icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M20.5 3.5A11.7 11.7 0 0 0 12.1 0C5.6 0 .4 5.2.4 11.7c0 2.1.6 4.1 1.6 5.8L.3 23.7l6.3-1.6a11.7 11.7 0 0 0 5.5 1.4h.1c6.4 0 11.7-5.2 11.7-11.7 0-3.1-1.2-6.1-3.4-8.3Zm-8.4 18c-1.7 0-3.4-.5-4.8-1.4l-.3-.2-3.7.9 1-3.6-.2-.3a9.6 9.6 0 1 1 8 4.6Zm5.3-7.2c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-1.7-.8-2.8-1.5-3.9-3.4-.3-.5.3-.4.8-1.4.1-.2.1-.4 0-.6l-.9-2.1c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.3 3.6 5.6 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2 .1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.1-1.4-.1-.1-.3-.2-.6-.4Z" /></svg></span><span>Falar no WhatsApp</span></a>
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
-    <script src="script.js?v=20261105"></script>
+    <script src="script.js?v=20261105-mobile"></script>
   </body>
 </html>
 

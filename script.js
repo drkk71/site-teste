@@ -151,11 +151,11 @@ function setupParallax() {
 
 function setupTreatments() {
   const details = {
-    massagens: { eyebrow: "Seu momento de relaxar", title: "Massagens", text: "Entre a correria do dia a dia e os compromissos da rotina, permita-se fazer uma pausa. Nossas massagens são um convite para desacelerar e dedicar um tempo ao seu bem-estar.", cta: "Conhecer massagens" },
-    laser: { eyebrow: "Tecnologia a favor do seu cuidado", title: "Procedimentos a laser", text: "Conheça os procedimentos a laser disponíveis na Moldar, suas indicações e os cuidados envolvidos. Nossa equipe poderá orientar você sobre as opções oferecidas.", cta: "Conhecer procedimentos" },
-    harmonizacao: { eyebrow: "Beleza com indicação individual", title: "Harmonização facial", text: "Converse com a Gabriella Monteiro sobre botox e ácido hialurônico. A indicação é feita após uma avaliação individual, de acordo com seus objetivos e características.", cta: "Tirar dúvidas sobre harmonização" },
-    estetica: { eyebrow: "Mais cuidado para a sua beleza", title: "Estética feminina", text: "Cada mulher tem suas preferências e sua própria maneira de se sentir bonita. Conheça cuidados estéticos para quem deseja dedicar mais atenção à beleza e ao autocuidado.", cta: "Conhecer cuidados estéticos" },
-    outros: { eyebrow: "Seu autocuidado pode ir além", title: "Outros cuidados", text: "Quer conhecer outras opções de atendimento? Converse com a Moldar e descubra quais serviços estão disponíveis.", cta: "Ver outras opções" }
+    massagens: { eyebrow: "Massoterapia", title: "Massagens", text: "Uma pausa para relaxar e cuidar do corpo. Pergunte sobre as massagens disponíveis.", cta: "Conhecer massagens" },
+    laser: { eyebrow: "Procedimentos a laser", title: "Laser", text: "Conheça os procedimentos oferecidos e descubra qual pode fazer sentido para você.", cta: "Tirar dúvidas sobre laser" },
+    harmonizacao: { eyebrow: "Harmonização facial", title: "Botox e ácido hialurônico", text: "A Gabriella orienta você após uma avaliação individual.", cta: "Falar com a Gabriella" },
+    estetica: { eyebrow: "Estética feminina", title: "Cuidados estéticos", text: "Converse com a equipe sobre as opções disponíveis para você.", cta: "Conhecer cuidados" },
+    outros: { eyebrow: "Mais opções", title: "Outros cuidados", text: "Conte o que procura e a equipe orienta você.", cta: "Falar com a equipe" }
   };
   const detail = $("#treatmentDetail");
   if (!detail) return;

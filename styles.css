@@ -135,9 +135,11 @@ section[id] { scroll-margin-top: 92px; }
 .treatments-layout { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(260px, .85fr); align-items: center; gap: clamp(40px, 8vw, 120px); min-height: 390px; }
 .treatment-list { border-top: 1px solid var(--line-light); }
 .treatment-entry { border-bottom: 1px solid var(--line-light); }
-.treatment-item { display: grid; grid-template-columns: 44px 1fr 24px; align-items: center; width: 100%; padding: 23px 0; border: 0; border-bottom: 1px solid var(--line-light); background: transparent; color: rgba(255,255,255,.52); text-align: left; cursor: pointer; transition: color .3s ease, padding .35s var(--ease); }
+.treatment-item { display: grid; grid-template-columns: 62px 1fr 24px; align-items: center; gap: 16px; width: 100%; padding: 13px 0; border: 0; border-bottom: 1px solid var(--line-light); background: transparent; color: rgba(255,255,255,.82); text-align: left; cursor: pointer; transition: color .3s ease, padding .35s var(--ease); }
+.treatment-thumb { width: 62px; height: 62px; object-fit: cover; background: var(--blush); border-radius: 2px; }
+.treatment-thumb--plain { display: grid; place-items: center; color: var(--plum); font-family: var(--serif); font-size: 34px; }
 .treatment-entry .treatment-item { border-bottom: 0; }
-.treatment-item:hover, .treatment-item.is-active { padding-left: 15px; color: var(--white); }
+.treatment-item:hover, .treatment-item.is-active { color: var(--white); }
 .treatment-item.is-active { color: var(--blush); }
 .treatment-number { font-size: 10px; letter-spacing: .1em; }
 .treatment-name { font-family: var(--serif); font-size: clamp(1.6rem, 2.5vw, 2.2rem); line-height: 1; }
@@ -275,15 +277,16 @@ section[id] { scroll-margin-top: 92px; }
   .header-inner { position: relative; z-index: 1; }
   .brand-copy strong { font-size: 23px; }
   .scroll-journey { display: none; }
-  .hero { min-height: max(680px, 100svh); align-items: end; }
-  .hero__wash { background: linear-gradient(0deg, rgba(248,243,238,.98) 0%, rgba(248,243,238,.88) 43%, rgba(248,243,238,.06) 86%); }
-  .hero__image { background-position: 64% 18%; }
-  .hero__content { padding-bottom: 58px; }
-  .hero h1 { margin-bottom: 22px; font-size: clamp(3.2rem, 15vw, 4.5rem); }
+  .hero { display: block; min-height: 0; padding-top: 70px; background: var(--cream); }
+  .hero__wash { display: none; }
+  .hero__image { position: relative; inset: auto; width: 100%; height: clamp(220px, 66vw, 350px); background-image: url("https://images.unsplash.com/photo-1552693673-1bf958298935?auto=format&fit=crop&w=850&q=78"); background-position: center 45%; transform: none; animation: none; }
+  .hero__content { padding-top: 32px; padding-bottom: 48px; background: var(--cream); }
+  .hero__content .eyebrow { margin-bottom: 15px; color: #783d52; font-size: 11px; letter-spacing: .1em; text-transform: none; }
+  .hero h1 { max-width: 580px; margin-bottom: 20px; font-size: clamp(2.8rem, 12vw, 4.2rem); line-height: .92; }
   .hero__intro { font-size: 15px; }
   .hero__actions { align-items: stretch; flex-direction: column; gap: 20px; }
   .hero__actions .button { width: 100%; }
-  .hero__location { margin-top: 32px; font-size: 9px; }
+  .hero__location { display: none; }
   .hero__scroll, .hero__stamp { display: none; }
   .trust-strip__inner { justify-content: flex-start; min-width: max-content; padding-block: 20px; animation: marquee 22s linear infinite; }
   .trust-strip__inner i { flex: 0 0 auto; }
@@ -299,15 +302,16 @@ section[id] { scroll-margin-top: 92px; }
   .treatments-layout { display: flex; flex-direction: column; align-items: stretch; min-height: 0; }
   .treatment-list { order: 1; }
   .treatment-detail { display: none; }
-  .treatment-item { grid-template-columns: 35px 1fr 24px; padding: 20px 0; }
-  .treatment-name { font-size: 1.65rem; }
+  .treatment-item { grid-template-columns: 56px minmax(0, 1fr) 20px; gap: 14px; padding: 12px 0; }
+  .treatment-thumb { width: 56px; height: 56px; }
+  .treatment-name { font-size: clamp(1.4rem, 6vw, 1.8rem); }
   .treatment-entry.is-active .treatment-inline { display: block; }
-  .treatment-inline { padding: 4px 22px 26px 35px; color: rgba(255,255,255,.76); }
+  .treatment-inline { padding: 4px 4px 24px 70px; color: rgba(255,255,255,.9); }
   .treatment-inline .eyebrow { margin-bottom: 12px; color: var(--blush); }
-  .treatment-inline h3 { margin: 0 0 14px; color: var(--white); font-family: var(--serif); font-size: 2.2rem; font-weight: 500; line-height: .95; }
-  .treatment-inline p:not(.eyebrow) { margin-bottom: 22px; font-size: 14px; line-height: 1.6; }
+  .treatment-inline h3 { margin: 0 0 10px; color: var(--white); font-family: var(--serif); font-size: 2rem; font-weight: 500; line-height: 1; }
+  .treatment-inline p:not(.eyebrow) { margin-bottom: 16px; font-size: 14px; line-height: 1.55; }
   .treatment-inline .arrow-link { font-size: 10px; }
-  .treatments-footer { display: block; margin-top: 55px; }
+  .treatments-footer { display: block; margin-top: 38px; }
   .treatments-footer span { display: block; margin-bottom: 22px; }
   .team-grid { display: block; }
   .team-card + .team-card { margin-top: 64px; }
@@ -342,6 +346,22 @@ section[id] { scroll-margin-top: 92px; }
   .footer-bottom { display: block; }
   .footer-bottom span { display: block; margin-top: 8px; }
   .whatsapp-fab { right: 16px; bottom: max(14px, env(safe-area-inset-bottom)); left: 16px; justify-content: center; padding: 11px 16px; }
+}
+
+@media (max-width: 420px) {
+  :root { --container: calc(100% - 32px); }
+  .hero h1 { font-size: clamp(2.65rem, 11.6vw, 3.1rem); }
+  .hero__intro { font-size: 14px; line-height: 1.55; }
+  .hero__actions { gap: 15px; }
+  .section { padding: 72px 0; }
+  .section-heading { margin-bottom: 34px; }
+  .title { font-size: clamp(2.45rem, 11vw, 3.2rem); }
+  .section-heading__aside { margin-top: 14px; font-size: 14px; }
+  .treatment-name { font-size: 1.43rem; }
+  .treatments-footer span { line-height: 1.5; }
+  .location-facade, .location-facade img { min-height: 310px; }
+  .location-map iframe { height: 245px; }
+  .contact-card strong { font-size: 21px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -17,7 +17,8 @@ Depois acesse `http://localhost:8080`.
 - `index.html`: textos, estrutura, SEO e URLs das imagens editoriais.
 - `styles.css`: tokens de cor, tipografia, espaçamentos, responsividade e animações.
 - `script.js`: interações e configuração comercial.
-- `assets/team-gabriella.jpg`, `assets/team-larissa.png`, `assets/massoterapia-sem-texto.jpg` e `assets/fachada-moldar.png`: fotos reais usadas nas áreas de equipe, massoterapia e localização, sem repetir a fachada na galeria.
+- `assets/team-gabriella.jpg`, `assets/team-larissa.png`, `assets/massoterapia-sem-texto.jpg` e `assets/fachada-moldar.png`: fotos da equipe, massoterapia e fachada.
+- O hero mobile e três opções de tratamento usam fotos ilustrativas do Unsplash. Para substituí-las, edite as URLs em `styles.css` e `index.html`.
 
 ### WhatsApp e Instagram
 
