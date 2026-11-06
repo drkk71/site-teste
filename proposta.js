@@ -8,14 +8,21 @@ const business = {
   mapsUrl: "https://www.google.com/maps/@-21.0909555,-45.0861834,838a,75y,15.75h,88.33t/data=!3m7!1e1!3m5!1sXnjsgWotchP3iTxNCMzUtQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D1.667179718406885%26panoid%3DXnjsgWotchP3iTxNCMzUtQ%26yaw%3D15.745637030271922!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
   directionsUrl: "https://www.google.com/maps/dir/?api=1&destination=-21.0909555,-45.0861834",
   whatsappMessages: {
-    booking: "Olá! Vim pelo site. Quero consultar serviços, valores e horários.",
-    massagens: "Olá! Vim pelo site da Moldar e quero saber sobre massagens.",
-    gabriella: "Olá! Vim pelo site da Moldar e quero saber sobre harmonização facial.",
-    laser: "Olá! Vim pelo site da Moldar e quero saber sobre procedimentos a laser.",
-    harmonizacao: "Olá! Vim pelo site da Moldar e quero saber sobre harmonização facial.",
-    estetica: "Olá! Vim pelo site da Moldar e quero saber sobre estética feminina.",
-    outros: "Olá! Vim pelo site da Moldar e quero conhecer outros cuidados.",
-    questions: "Olá! Vim pelo site da Moldar e tenho uma dúvida."
+    booking: "Olá! Vim pelo site da Moldar e quero falar com a equipe.",
+    header: "Olá! Vim pelo site da Moldar. Quero conhecer os serviços e saber como posso agendar.",
+    hero: "Olá! Vim pelo site da Moldar. Quero entender qual atendimento combina com o que procuro.",
+    prices: "Olá! Vim pelo site da Moldar. Quero consultar horários disponíveis e valores dos serviços.",
+    contact: "Olá! Vim pelo site da Moldar. Quero consultar horários e valores para agendar um atendimento.",
+    phone: "Olá! Vim pelo site da Moldar. Encontrei este número no site e gostaria de falar com a equipe.",
+    footer: "Olá! Vim pelo site e quero falar com a equipe da Moldar sobre um atendimento.",
+    floating: "Olá! Vim pelo site da Moldar. Pode me ajudar a escolher um atendimento?",
+    massagens: "Olá! Vim pelo site da Moldar. Quero saber mais sobre as opções de massagens, valores e horários.",
+    gabriella: "Olá! Vim pelo site da Moldar. Gostaria de saber sobre harmonização facial com Gabriella Monteiro.",
+    laser: "Olá! Vim pelo site da Moldar. Quero conhecer os procedimentos a laser disponíveis, valores e cuidados.",
+    harmonizacao: "Olá! Vim pelo site da Moldar. Quero saber quais opções de harmonização facial estão disponíveis, incluindo Botox e ácido hialurônico.",
+    estetica: "Olá! Vim pelo site da Moldar. Quero conhecer os cuidados de estética feminina disponíveis e consultar valores.",
+    outros: "Olá! Vim pelo site da Moldar e quero conhecer outros cuidados disponíveis.",
+    questions: "Olá! Vim pelo site da Moldar e estou com uma dúvida sobre os serviços. Podem me ajudar?"
   }
 };
 
@@ -198,7 +205,7 @@ function setupTreatments() {
   };
   const detail = $("#treatmentDetail");
   if (!detail) return;
-  const markup = (data, treatment) => `<div class="treatment-visual"><img src="${data.image}" alt="${data.alt}" width="${data.width}" height="${data.height}" loading="lazy" decoding="async" /></div><div class="treatment-detail__copy"><p>${data.text}</p><a class="arrow-link arrow-link--light js-whatsapp" href="#contato" data-message="${treatment}">${data.cta} <span aria-hidden="true">↗</span></a></div>`;
+  const markup = (data, treatment) => `<div class="treatment-visual"><img src="${data.image}" alt="${data.alt}" width="${data.width}" height="${data.height}" loading="lazy" decoding="async" /></div><div class="treatment-detail__copy"><p>${data.text}</p><a class="arrow-link arrow-link--light js-whatsapp" href="#contato" data-message="${treatment}">${data.cta}</a></div>`;
   const getDetail = (button) => details[button?.dataset?.treatment];
   const syncInlineDetails = (activeButton) => {
     $$(".treatment-entry").forEach((entry) => {

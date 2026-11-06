@@ -80,6 +80,8 @@ body { background: var(--cream); }
 .contact-card__row { grid-template-columns: 30px minmax(0,1fr); gap: 12px; padding: 20px 0; border-color: rgba(240,222,226,.22); }
 .contact-card__row:last-child { border-bottom: 0; padding-bottom: 0; }
 .contact-icon { width: 28px; height: 28px; color: #e3bcca; border-color: rgba(240,222,226,.32); font-size: 17px; }
+.contact-icon svg { display: block; width: 15px; height: 15px; flex: 0 0 auto; }
+.arrow-link.js-whatsapp { gap: 0; transition: color .25s ease; }
 .contact-card small { font-size: 9px; letter-spacing: .12em; margin-bottom: 8px; }
 .contact-card strong { font-family: var(--sans); font-size: 14px; font-weight: 500; line-height: 1.5; overflow-wrap: anywhere; }
 .contact-card p { color: #d8c7ce; font-size: 12px; line-height: 1.65; margin-top: 5px; }
