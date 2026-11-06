@@ -1,33 +1,33 @@
 # Moldar Centro Estético
 
-Landing page estática, responsiva e editável para a Moldar Centro Estético, em Perdões–MG.
+Landing page responsiva para a Moldar Centro Estético, em Perdões–MG.
 
-## Como visualizar
+## Visualizar
 
-Abra `index.html` diretamente no navegador. Para testar com um servidor local, use qualquer servidor estático apontando para esta pasta, por exemplo:
+Abra `index.html` no navegador. Para testar em um servidor local, na pasta do projeto execute:
 
 ```bash
-python -m http.server 8080 --directory outputs
+python -m http.server 8080
 ```
 
 Depois acesse `http://localhost:8080`.
 
-## Onde editar
+## Editar
 
-- `index.html`: textos, estrutura, SEO e URLs das imagens editoriais.
-- `styles.css`: tokens de cor, tipografia, espaçamentos, responsividade e animações.
-- `script.js`: interações e configuração comercial.
-- `assets/team-gabriella.jpg`, `assets/team-larissa.png`, `assets/massoterapia-sem-texto.jpg` e `assets/fachada-moldar.png`: fotos da equipe, massoterapia e fachada.
-- O hero mobile e três opções de tratamento usam fotos ilustrativas do Unsplash. Para substituí-las, edite as URLs em `styles.css` e `index.html`.
+- `index.html`: textos, estrutura, SEO, dados comerciais e links.
+- `styles.css`: estilos gerais, tipografia e animações da identidade visual.
+- `proposta.css`: refinamentos atuais de cores, espaçamentos e adaptação responsiva.
+- `proposta.js`: WhatsApp, menu, seleção dos tratamentos, FAQ e comportamento dos botões.
+- `assets/optimized/`: versões leves para a página das fotos da equipe e da fachada.
+- `assets/`: imagens originais e foto da massagem usada nos serviços.
 
-### WhatsApp e Instagram
+As imagens ilustrativas de hero e serviços são externas e podem ser substituídas nas URLs de `styles.css` e `proposta.js`. As imagens reais da equipe e da fachada foram preservadas; os arquivos em `assets/optimized/` são cópias comprimidas para carregamento mais rápido.
 
-O WhatsApp oficial já está configurado em `script.js` com mensagens curtas que identificam a origem pelo site. O Instagram oficial está aplicado no contato e no footer.
-
-## Informações aplicadas
+## Informações comerciais
 
 - Endereço: Rua Prof. Figueiras, 117, Perdões–MG, CEP 37260-000.
-- Funcionamento: segunda a sexta, das 8h às 20h; sábado, das 8h às 15h.
-- Localização e panorama integrados ao Google Maps.
-- WhatsApp com mensagens curtas identificando que o contato veio pelo site.
+- Horários: segunda a sexta, das 8h às 20h; sábado, das 8h às 15h.
+- WhatsApp: +55 (35) 9845-2225. As mensagens pré-preenchidas informam que a pessoa veio pelo site.
+- Instagram: [@moldar_centroestetico](https://www.instagram.com/moldar_centroestetico/).
 
+O título, a descrição, o favicon, os metadados de compartilhamento, os dados estruturados e os arquivos `robots.txt` e `sitemap.xml` estão incluídos.
