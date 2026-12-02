@@ -15,7 +15,8 @@ jobs:
         run: |
           mkdir -p docs
           google-chrome --headless=new --no-sandbox --disable-gpu --hide-scrollbars --window-size=1280,800 --virtual-time-budget=15000 --screenshot=/tmp/shot.png https://drkk71.github.io/site-teste/
-          convert /tmp/shot.png -quality 85 docs/landing_site-teste.jpg
+          python3 -m pip install --quiet pillow
+          python3 -c "from PIL import Image; Image.open('/tmp/shot.png').convert('RGB').save('docs/landing_site-teste.jpg', quality=85)"
       - name: Grava a imagem no repositorio
         run: |
           git config user.name "drkk71"
