@@ -1,0 +1,25 @@
+name: print
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/print.yml
+permissions:
+  contents: write
+jobs:
+  print:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tira o print da pagina publicada
+        run: |
+          mkdir -p docs
+          google-chrome --headless=new --no-sandbox --disable-gpu --hide-scrollbars --window-size=1280,800 --virtual-time-budget=15000 --screenshot=/tmp/shot.png https://drkk71.github.io/site-teste/
+          convert /tmp/shot.png -quality 85 docs/landing_site-teste.jpg
+      - name: Grava a imagem no repositorio
+        run: |
+          git config user.name "drkk71"
+          git config user.email "drkk71@users.noreply.github.com"
+          git add docs
+          git commit -m "Adiciona imagem da pagina inicial"
+          git push
