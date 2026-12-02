@@ -4,7 +4,7 @@ Página de apresentação, responsiva, para um centro estético de Perdões (MG)
 
 Site publicado: https://drkk71.github.io/site-teste/
 
-![Página inicial da Moldar Centro Estético](docs/landing.png)
+![Página inicial da Moldar Centro Estético](docs/landing_site-teste.jpg)
 
 ## O que o projeto faz
 
