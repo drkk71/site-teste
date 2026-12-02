@@ -1,33 +1,34 @@
-# Moldar Centro Estético
+# Moldar Centro Estético: landing page
 
-Landing page responsiva para a Moldar Centro Estético, em Perdões–MG.
+Página de apresentação, responsiva, para um centro estético de Perdões (MG). O objetivo é mostrar os tratamentos e levar o visitante ao contato pelo WhatsApp.
 
-## Visualizar
+![Página inicial da Moldar Centro Estético](docs/landing.png)
 
-Abra `index.html` no navegador. Para testar em um servidor local, na pasta do projeto execute:
+## O que o projeto faz
+
+- Apresenta a clínica e os tratamentos oferecidos.
+- Permite escolher o tratamento e abrir o WhatsApp com uma mensagem já preenchida, que informa que a pessoa veio pelo site.
+- Menu adaptado para celular e seção de perguntas frequentes.
+- Layout responsivo, de celular a computador.
+- SEO básico: título, descrição, ícone, metadados de compartilhamento, dados estruturados, `robots.txt` e `sitemap.xml`.
+
+## Tecnologias
+
+HTML5, CSS3 e JavaScript puro, sem frameworks nem etapa de build.
+
+## Como rodar
+
+Abra o arquivo `index.html` no navegador. Para testar com um servidor local, rode na pasta do projeto:
 
 ```bash
 python -m http.server 8080
 ```
 
-Depois acesse `http://localhost:8080`.
+e acesse http://localhost:8080.
 
-## Editar
+## Estrutura
 
-- `index.html`: textos, estrutura, SEO, dados comerciais e links.
-- `styles.css`: estilos gerais, tipografia e animações da identidade visual.
-- `proposta.css`: refinamentos atuais de cores, espaçamentos e adaptação responsiva.
-- `proposta.js`: WhatsApp, menu, seleção dos tratamentos, FAQ e comportamento dos botões.
-- `assets/optimized/`: versões leves para a página das fotos da equipe e da fachada.
-- `assets/`: imagens originais e foto da massagem usada nos serviços.
-
-As imagens ilustrativas de hero e serviços são externas e podem ser substituídas nas URLs de `styles.css` e `proposta.js`. As imagens reais da equipe e da fachada foram preservadas; os arquivos em `assets/optimized/` são cópias comprimidas para carregamento mais rápido.
-
-## Informações comerciais
-
-- Endereço: Rua Prof. Figueiras, 117, Perdões–MG, CEP 37260-000.
-- Horários: segunda a sexta, das 8h às 20h; sábado, das 8h às 15h.
-- WhatsApp: +55 (35) 9845-2225. As mensagens pré-preenchidas informam que a pessoa veio pelo site.
-- Instagram: [@moldar_centroestetico](https://www.instagram.com/moldar_centroestetico/).
-
-O título, a descrição, o favicon, os metadados de compartilhamento, os dados estruturados e os arquivos `robots.txt` e `sitemap.xml` estão incluídos.
+- `index.html`: textos, estrutura e metadados
+- `styles.css` e `proposta.css`: estilos e adaptação responsiva
+- `script.js` e `proposta.js`: menu, escolha de tratamentos, perguntas frequentes e botões de contato
+- `assets/`: imagens
