@@ -2,6 +2,8 @@
 
 Página de apresentação, responsiva, para um centro estético de Perdões (MG). O objetivo é mostrar os tratamentos e levar o visitante ao contato pelo WhatsApp.
 
+Site publicado: https://drkk71.github.io/site-teste/
+
 ![Página inicial da Moldar Centro Estético](docs/landing.png)
 
 ## O que o projeto faz
